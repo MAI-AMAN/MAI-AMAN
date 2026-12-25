@@ -50,3 +50,5 @@
 **[VibeGuard](https://github.com/MAI-AMAN/VibeGuard)** · Python, AST, pytest, Ruff, mypy, GitHub MCP. A reliability agent that reproduces a code risk in a sandbox, writes a minimal patch, checks it in an isolated worktree and opens a pull request. Nothing ships without human approval.
 
 **[CropIntelli](https://github.com/MAI-AMAN/Crop_Price_Prediction.)** · Python, Flask, Scikit-learn, XGBoost, CatBoost. Forecasts crop prices from market history, yield and weather data, with CSV uploads and downloadable reports.
+
+<!-- The drawings come from generator/profile.mjs. Edit it, then run: cd generator && npm install && npm run build -->
