@@ -25,7 +25,6 @@
 
 ▸ **Now building** · **Linkling** · a Mac mascot that hangs from the notch, eats the links I give him and sorts them into sections<br>
 ▸ **Creator** · **[V1](https://v1-sites.vercel.app)** · turns a screen recording or a sentence into a website, scores it against the original and repairs itself · **live**<br>
-▸ **Open source** · **[Jenkins AI chatbot plugin](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/664)** · fixed "does not require" being stored as a dependency · **merged** Dec 2026 · [all my open source pull requests](https://github.com/search?q=author%3AMAI-AMAN+-user%3AMAI-AMAN+is%3Apr&type=pullrequests)<br>
 ▸ **Creator** · **[portfoliox](https://github.com/MAI-AMAN/portfoliox)** · turns a resume and a GitHub account into a portfolio website · **6 designs**, downloaded as one file<br>
 ▸ **Creator** · **[VibeGuard](https://github.com/MAI-AMAN/VibeGuard)** · an agent that reproduces code risks, patches them and opens pull requests · **3 human approval gates**<br>
 ▸ **Hardware** · **[Car health monitor](https://github.com/MAI-AMAN/car-health-monitoring-system)** · a live dashboard for an ESP32 car sensor prototype, read over USB<br>
@@ -45,6 +44,11 @@
   <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
   <img src="assets/divider-light.svg" width="100%" alt="">
 </picture>
+
+### Open source
+
+<!-- open-source:start -->
+<!-- open-source:end -->
 
 ### Selected work
 
