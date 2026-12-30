@@ -11,9 +11,9 @@ export default {
     items: [
       ['2nd prize', 'Polaris x OpenSwarm Hackathon'],
       ['IEEE Xplore', 'published paper, 2026'],
-      ['4th place', 'Inventron Hackathon, KLE Tech'],
+      ['Merged PR', 'Jenkins AI chatbot plugin'],
     ],
-    alt: '2nd prize at the Polaris x OpenSwarm Hackathon. Paper published on IEEE Xplore in 2026. 4th place at the Inventron Hackathon, KLE Technological University.',
+    alt: '2nd prize at the Polaris x OpenSwarm Hackathon. Paper published on IEEE Xplore in 2026. Pull request merged into the Jenkins AI chatbot plugin.',
   },
   // [label, devicon name] shows a logo; [label] alone gets the row's colour.
   tech: [

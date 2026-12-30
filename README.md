@@ -13,19 +13,22 @@
 <a href="https://x.com/mai__aman">X</a> ·
 <a href="mailto:aman2608prasad@gmail.com">Email</a> ·
 <a href="https://github.com/MAI-AMAN?tab=repositories">Repositories</a> ·
-<a href="https://github.com/MAI-AMAN/portfoliox">portfoliox</a>
+<a href="https://v1-sites.vercel.app">V1</a>
 </td>
 </tr>
 </table>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
-  <img src="assets/stats-light.svg" width="100%" alt="2nd prize at the Polaris x OpenSwarm Hackathon. Paper published on IEEE Xplore in 2026. 4th place at the Inventron Hackathon, KLE Technological University.">
+  <img src="assets/stats-light.svg" width="100%" alt="2nd prize at the Polaris x OpenSwarm Hackathon. Paper published on IEEE Xplore in 2026. Pull request merged into the Jenkins AI chatbot plugin.">
 </picture>
 
 ▸ **Now building** · **Linkling** · a Mac mascot that hangs from the notch, eats the links I give him and sorts them into sections<br>
+▸ **Creator** · **[V1](https://v1-sites.vercel.app)** · turns a screen recording or a sentence into a website, scores it against the original and repairs itself · **live**<br>
+▸ **Open source** · **[Jenkins AI chatbot plugin](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/664)** · fixed "does not require" being stored as a dependency · **merged** Dec 2026 · [all my open source pull requests](https://github.com/search?q=author%3AMAI-AMAN+-user%3AMAI-AMAN+is%3Apr&type=pullrequests)<br>
 ▸ **Creator** · **[portfoliox](https://github.com/MAI-AMAN/portfoliox)** · turns a resume and a GitHub account into a portfolio website · **6 designs**, downloaded as one file<br>
 ▸ **Creator** · **[VibeGuard](https://github.com/MAI-AMAN/VibeGuard)** · an agent that reproduces code risks, patches them and opens pull requests · **3 human approval gates**<br>
+▸ **Hardware** · **[Car health monitor](https://github.com/MAI-AMAN/car-health-monitoring-system)** · a live dashboard for an ESP32 car sensor prototype, read over USB<br>
 ▸ **Web Developer Intern, then Tech Lead** · **Yung Drip** · Nov 2025 to Apr 2026 · built and deployed the company website and SaaS frontend · promoted during the internship<br>
 ▸ **Polaris x OpenSwarm Hackathon** · **2nd prize** for [OpenBetterSwarm](https://github.com/MAI-AMAN/OPENBETTERSWARM) · Jul 2026<br>
 ▸ **Inventron Hackathon**, KLE Technological University · **4th place**<br>
@@ -44,6 +47,8 @@
 </picture>
 
 ### Selected work
+
+**[V1](https://github.com/MAI-AMAN/V1)** · Next.js, Python, FastAPI, Playwright, Gemini. Show it a recording of a website and it rebuilds the page, compares its work with the recording and repairs the weakest sections. It also builds from one sentence. [Try it](https://v1-sites.vercel.app) with your own Gemini key, or [see an example](https://v1-sites.vercel.app/example). Based on [v0dev_Final](https://github.com/AntarikshRanjan/v0dev_Final).
 
 **[portfoliox](https://github.com/MAI-AMAN/portfoliox)** · Next.js, TypeScript. Turns a resume, a LinkedIn profile and a GitHub account into a portfolio website. Six designs, exported as a single HTML file, with the resume and photo kept in the browser.
 
