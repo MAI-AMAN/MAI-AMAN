@@ -48,8 +48,9 @@
 ### Open source
 
 <!-- open-source:start -->
+▸ **[Catrobat/Catroweb](https://github.com/Catrobat/Catroweb/pull/8958)** · Start Cap with the Valkey it needs · **merged** Dec 2026<br>
 ▸ **[Jenkins AI chatbot plugin](https://github.com/jenkinsci/resources-ai-chatbot-plugin/pull/664)** · fixed "does not require" being stored as a dependency · **merged** Dec 2026<br>
-▸ **1 merged** so far · [see all, including the ones in review](https://github.com/search?q=author%3AMAI-AMAN+-user%3AMAI-AMAN+is%3Apr&type=pullrequests)
+▸ **2 merged** so far · [see all, including the ones in review](https://github.com/search?q=author%3AMAI-AMAN+-user%3AMAI-AMAN+is%3Apr&type=pullrequests)
 <!-- open-source:end -->
 
 ### Selected work
